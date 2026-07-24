@@ -1,8 +1,0 @@
-[
-{
-  "directory": "C:/Main/HelloWorld/build",
-  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -std=gnu++20 -o CMakeFiles\\HelloWorld.dir\\src\\main.cpp.obj -c C:\\Main\\HelloWorld\\src\\main.cpp",
-  "file": "C:/Main/HelloWorld/src/main.cpp",
-  "output": "C:/Main/HelloWorld/build/CMakeFiles/HelloWorld.dir/src/main.cpp.obj"
-}
-]

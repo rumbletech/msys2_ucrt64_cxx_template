@@ -1,3 +1,0 @@
-C:/Main/HelloWorld/build/CMakeFiles/HelloWorld.dir
-C:/Main/HelloWorld/build/CMakeFiles/edit_cache.dir
-C:/Main/HelloWorld/build/CMakeFiles/rebuild_cache.dir
